@@ -1,5 +1,7 @@
 # Security checklist (Phase 8)
 
+Report vulnerabilities privately through GitHub Security Advisories. See [SECURITY.md](../SECURITY.md). Do not use a public issue.
+
 ## Secrets
 
 | Secret                     | Where                         | Browser? |

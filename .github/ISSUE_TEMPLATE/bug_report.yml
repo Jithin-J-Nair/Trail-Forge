@@ -1,0 +1,65 @@
+name: Bug report
+description: Something in TrailForge behaves incorrectly
+title: 'fix: '
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues first. Security vulnerabilities belong in GitHub Security Advisories, not here.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What went wrong, in a few sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Commands, inputs (area, theme, duration), and what you clicked.
+      placeholder: |
+        1. npm run dev
+        2. Open /app
+        3. Generate a tour for ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - apps/web
+        - apps/api
+        - packages/shared
+        - docs
+        - other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit or version
+      description: Git commit, or "main" plus the date you tried.
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Environment
+      description: Node version, OS, browser, and whether you used mock, demo, or live OSM. Do not paste secrets or personal data.
+    validations:
+      required: false
